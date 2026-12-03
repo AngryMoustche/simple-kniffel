@@ -11,9 +11,13 @@
   - Contenant une section règles du jeux
 
  - Vérifications message d’erreur (Paramétrables)
-     - pour les cases déjà remplies
-     - pour les oublis de joueurs
-     - tout le joueurs doivent avoir le même nombre de catégories remplies a la fin d'un tour
+     - pour les cases déjà remplies (si une case a été remplie dans un tour précédant)
+     - pour les oublis de joueurs (si un joueur n'a pas joué ce tour)
+         - tout le joueurs doivent avoir le même nombre de catégories remplies a la fin d'un tour sinon il y a un msg d'érreur
+      
+  - Décoration:
+    - il y a un petit délai entre la fin de la partie et le calcul du score
+    - pareil pour entre le score haut, le score bonus t le score bas. 
 
 ### Éléments de calcul:
 - Calcul des scores:
